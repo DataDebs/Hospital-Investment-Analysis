@@ -69,7 +69,9 @@ The dashboards allow users to explore trends and compare hospital performance ac
 
 ---
 
-# Metadata
+# Data Information
+- Dataset Name: NorthBridge Health Investment Fund
+- Dataset Source: https://drive.google.com/drive/folders/1fmnKxx79FtKPy1i-c5ChYRbR8k4G7SIZ?usp=drive_link
 
 The dataset contains healthcare and financial information collected across the three hospitals. The data includes:
 
@@ -299,10 +301,10 @@ GreenField General Hospital presents the opposite profile: a hospital with an ex
 
 From both an investor's perspective and a healthcare impact perspective, GGH represents the strongest long-term investment opportunity among the three hospitals.
 
+#### Your feedback will be much appreciated. Kindly message me on Linkedln (Anyanwu Deborah) or via email (anyanwudeborah15@gmail.com)
+#### Thank you
 
 
 
-# Conclusion
 
-Summarize the overall findings and justify the recommended hospital for investment using the evidence gathered throughout the analysis.
 
