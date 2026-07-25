@@ -57,7 +57,7 @@ Built interactive Power BI dashboards to enable dynamic analysis using filters a
 * Age Group
 * Claim Status
 
-The dashboards allow users to explore trends and compare hospital performance across multiple business and healthcare metrics.
+The dashboards allow users to explore trends and compare hospital performance across multiple healthcare metrics.
 
 ---
 
